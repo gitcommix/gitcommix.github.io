@@ -105,6 +105,26 @@
         border-radius: 6px;
         font-size: 0.92em;
       }
+      .lang-switch {
+        display: flex;
+        justify-content: flex-end;
+        gap: 4px;
+        margin-bottom: 12px;
+      }
+      .lang-switch button {
+        background: none;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 999px;
+        padding: 4px 12px;
+        font: inherit;
+        font-size: 14px;
+        cursor: pointer;
+      }
+      .lang-switch button[aria-pressed='true'] {
+        color: var(--cream);
+        border-color: var(--scarlet);
+      }
       footer {
         margin-top: 48px;
         padding-top: 20px;
@@ -116,212 +136,445 @@
   </head>
   <body>
     <div class="wrap">
-      <header>
-        <p class="eyebrow">PYRAMIDE</p>
-        <h1>Politique de confidentialité</h1>
-        <p class="meta">
-          Éditeur : <strong>GitCommix</strong> · Dernière mise à jour : 18 décembre 2026
+      <nav class="lang-switch" aria-label="Langue / Language">
+        <button type="button" data-set-lang="fr" lang="fr">Français</button>
+        <button type="button" data-set-lang="en" lang="en">English</button>
+      </nav>
+
+      <div class="lang-block" lang="fr">
+        <header>
+          <p class="eyebrow">PYRAMIDE</p>
+          <h1>Politique de confidentialité</h1>
+          <p class="meta">
+            Éditeur : <strong>GitCommix</strong> · Dernière mise à jour : 18 décembre 2026
+          </p>
+        </header>
+
+        <p>
+          PYRAMIDE est une application mobile de jeu de cartes à boire, <strong>réservée
+          aux personnes de 18 ans et plus</strong>. Cette politique explique quelles données
+          l'application traite, pourquoi, et quels sont vos droits. Nous appliquons une
+          approche de minimisation : PYRAMIDE ne demande <strong>aucun compte</strong> et ne
+          collecte aucune donnée d'identification directe.
         </p>
-      </header>
 
-      <p>
-        PYRAMIDE est une application mobile de jeu de cartes à boire, <strong>réservée
-        aux personnes de 18 ans et plus</strong>. Cette politique explique quelles données
-        l'application traite, pourquoi, et quels sont vos droits. Nous appliquons une
-        approche de minimisation : PYRAMIDE ne demande <strong>aucun compte</strong> et ne
-        collecte aucune donnée d'identification directe.
-      </p>
+        <h2>1. Responsable du traitement</h2>
+        <p>
+          Le responsable du traitement est <strong>GitCommix</strong>, éditeur de
+          l'application PYRAMIDE.<br />
+          Contact : <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a>
+        </p>
 
-      <h2>1. Responsable du traitement</h2>
-      <p>
-        Le responsable du traitement est <strong>GitCommix</strong>, éditeur de
-        l'application PYRAMIDE.<br />
-        Contact : <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a>
-      </p>
+        <h2>2. Données traitées</h2>
+        <ul>
+          <li>
+            <strong>Aucune donnée d'identification directe.</strong> Les noms de joueurs
+            que vous saisissez restent <strong>stockés localement</strong> sur votre appareil
+            et ne sont jamais transmis.
+          </li>
+          <li>
+            <strong>Publicité (Google AdMob)</strong> : identifiant publicitaire de
+            l'appareil et données techniques (type d'appareil, système d'exploitation,
+            pays approximatif) pour diffuser et mesurer les publicités.
+          </li>
+          <li>
+            <strong>Mesure d'audience (Google Firebase Analytics)</strong> : identifiant
+            d'installation de l'application, identifiant publicitaire, type d'appareil, pays
+            ou région approximatifs, écrans vus, achats et actions dans la boutique (habillages
+            essayés, équipés ou obtenus, publicités récompensées vues), afin de comprendre
+            l'usage du jeu. Les noms de joueurs n'en font jamais partie.
+          </li>
+          <li>
+            <strong>Achats (Google Play &amp; RevenueCat)</strong> : état de votre
+            abonnement / achats et identifiants de transaction, afin de débloquer les
+            contenus. <strong>Aucune coordonnée bancaire n'est traitée par PYRAMIDE</strong> —
+            le paiement est géré par Google Play.
+          </li>
+          <li>
+            <strong>Préférences &amp; pièces virtuelles</strong> (langue, options, solde de
+            pièces) : stockées <strong>localement</strong> sur l'appareil.
+          </li>
+          <li>
+            <strong>Diagnostic technique (Sentry)</strong> : en cas de plantage ou d'erreur
+            de l'application, des données techniques (type d'appareil, version d'Android,
+            version de l'application, trace technique de l'erreur) sont transmises afin
+            d'identifier et de corriger le problème. Ces rapports
+            <strong>n'incluent pas les noms de joueurs</strong> ni d'identifiant direct.
+          </li>
+        </ul>
 
-      <h2>2. Données traitées</h2>
-      <ul>
-        <li>
-          <strong>Aucune donnée d'identification directe.</strong> Les noms de joueurs
-          que vous saisissez restent <strong>stockés localement</strong> sur votre appareil
-          et ne sont jamais transmis.
-        </li>
-        <li>
-          <strong>Publicité (Google AdMob)</strong> : identifiant publicitaire de
-          l'appareil et données techniques (type d'appareil, système d'exploitation,
-          pays approximatif) pour diffuser et mesurer les publicités.
-        </li>
-        <li>
-          <strong>Mesure d'audience (Google Firebase Analytics)</strong> : identifiant
-          d'installation de l'application, identifiant publicitaire, type d'appareil, pays
-          ou région approximatifs, écrans vus, achats et actions dans la boutique (habillages
-          essayés, équipés ou obtenus, publicités récompensées vues), afin de comprendre
-          l'usage du jeu. Les noms de joueurs n'en font jamais partie.
-        </li>
-        <li>
-          <strong>Achats (Google Play &amp; RevenueCat)</strong> : état de votre
-          abonnement / achats et identifiants de transaction, afin de débloquer les
-          contenus. <strong>Aucune coordonnée bancaire n'est traitée par PYRAMIDE</strong> —
-          le paiement est géré par Google Play.
-        </li>
-        <li>
-          <strong>Préférences &amp; pièces virtuelles</strong> (langue, options, solde de
-          pièces) : stockées <strong>localement</strong> sur l'appareil.
-        </li>
-        <li>
-          <strong>Diagnostic technique (Sentry)</strong> : en cas de plantage ou d'erreur
-          de l'application, des données techniques (type d'appareil, version d'Android,
-          version de l'application, trace technique de l'erreur) sont transmises afin
-          d'identifier et de corriger le problème. Ces rapports
-          <strong>n'incluent pas les noms de joueurs</strong> ni d'identifiant direct.
-        </li>
-      </ul>
+        <h2>3. Finalités et bases légales</h2>
+        <ul>
+          <li>
+            <strong>Faire fonctionner le jeu</strong> et mémoriser vos préférences —
+            exécution du service.
+          </li>
+          <li>
+            <strong>Diffuser des publicités</strong> : personnalisées uniquement avec
+            <strong>votre consentement</strong> (voir §4), sinon non personnalisées.
+          </li>
+          <li>
+            <strong>Mesurer l'usage de l'application</strong> : dans l'Espace économique
+            européen, au Royaume-Uni et en Suisse, uniquement avec
+            <strong>votre consentement</strong> (voir §4). Ailleurs, cette mesure est active
+            par défaut.
+          </li>
+          <li>
+            <strong>Gérer les achats et abonnements</strong> — exécution du contrat.
+          </li>
+          <li>
+            <strong>Détecter et corriger les plantages et erreurs</strong> (diagnostic via
+            Sentry) — <strong>intérêt légitime</strong> à assurer la stabilité et la
+            sécurité de l'application.
+          </li>
+        </ul>
 
-      <h2>3. Finalités et bases légales</h2>
-      <ul>
-        <li>
-          <strong>Faire fonctionner le jeu</strong> et mémoriser vos préférences —
-          exécution du service.
-        </li>
-        <li>
-          <strong>Diffuser des publicités</strong> : personnalisées uniquement avec
-          <strong>votre consentement</strong> (voir §4), sinon non personnalisées.
-        </li>
-        <li>
-          <strong>Mesurer l'usage de l'application</strong> : dans l'Espace économique
-          européen, au Royaume-Uni et en Suisse, uniquement avec
-          <strong>votre consentement</strong> (voir §4). Ailleurs, cette mesure est active
-          par défaut.
-        </li>
-        <li>
-          <strong>Gérer les achats et abonnements</strong> — exécution du contrat.
-        </li>
-        <li>
-          <strong>Détecter et corriger les plantages et erreurs</strong> (diagnostic via
-          Sentry) — <strong>intérêt légitime</strong> à assurer la stabilité et la
-          sécurité de l'application.
-        </li>
-      </ul>
+        <h2>4. Publicité, mesure d'audience et consentement</h2>
+        <p>
+          Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un
+          <strong>formulaire de consentement Google (UMP)</strong> vous est présenté au
+          premier lancement. Vous pouvez <strong>accepter</strong> ou
+          <strong>refuser</strong> les publicités personnalisées. Ce choix vaut aussi pour la
+          mesure d'audience : sans votre accord, elle reste désactivée. Vous pouvez
+          <strong>modifier votre choix à tout moment</strong> via le bouton
+          « Confidentialité » dans la boutique de l'application, ou dans les paramètres de
+          votre appareil.
+        </p>
 
-      <h2>4. Publicité, mesure d'audience et consentement</h2>
-      <p>
-        Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un
-        <strong>formulaire de consentement Google (UMP)</strong> vous est présenté au
-        premier lancement. Vous pouvez <strong>accepter</strong> ou
-        <strong>refuser</strong> les publicités personnalisées. Ce choix vaut aussi pour la
-        mesure d'audience : sans votre accord, elle reste désactivée. Vous pouvez
-        <strong>modifier votre choix à tout moment</strong> via le bouton
-        « Confidentialité » dans la boutique de l'application, ou dans les paramètres de
-        votre appareil.
-      </p>
+        <h2>5. Destinataires et sous-traitants</h2>
+        <p>Les données ci-dessus peuvent être traitées par&nbsp;:</p>
+        <ul>
+          <li>
+            <strong>Google</strong> (AdMob, Firebase Analytics, Google Play) —
+            <a href="https://policies.google.com/privacy" rel="noopener" target="_blank"
+              >politique de confidentialité Google</a
+            >.
+          </li>
+          <li>
+            <strong>RevenueCat</strong> (gestion des abonnements) —
+            <a href="https://www.revenuecat.com/privacy" rel="noopener" target="_blank"
+              >politique de confidentialité RevenueCat</a
+            >.
+          </li>
+          <li>
+            <strong>Sentry</strong> (Functional Software, Inc. — diagnostic des plantages
+            et erreurs) —
+            <a href="https://sentry.io/privacy/" rel="noopener" target="_blank"
+              >politique de confidentialité Sentry</a
+            >.
+          </li>
+        </ul>
 
-      <h2>5. Destinataires et sous-traitants</h2>
-      <p>Les données ci-dessus peuvent être traitées par&nbsp;:</p>
-      <ul>
-        <li>
-          <strong>Google</strong> (AdMob, Firebase Analytics, Google Play) —
-          <a href="https://policies.google.com/privacy" rel="noopener" target="_blank"
-            >politique de confidentialité Google</a
-          >.
-        </li>
-        <li>
-          <strong>RevenueCat</strong> (gestion des abonnements) —
-          <a href="https://www.revenuecat.com/privacy" rel="noopener" target="_blank"
-            >politique de confidentialité RevenueCat</a
-          >.
-        </li>
-        <li>
-          <strong>Sentry</strong> (Functional Software, Inc. — diagnostic des plantages
-          et erreurs) —
-          <a href="https://sentry.io/privacy/" rel="noopener" target="_blank"
-            >politique de confidentialité Sentry</a
-          >.
-        </li>
-      </ul>
+        <h2>6. Transferts hors Union européenne</h2>
+        <p>
+          Ces prestataires peuvent traiter des données en dehors de l'Union européenne
+          (notamment aux États-Unis). Ces transferts sont encadrés par les garanties
+          appropriées prévues par le RGPD (clauses contractuelles types, cadres de
+          certification en vigueur).
+        </p>
 
-      <h2>6. Transferts hors Union européenne</h2>
-      <p>
-        Ces prestataires peuvent traiter des données en dehors de l'Union européenne
-        (notamment aux États-Unis). Ces transferts sont encadrés par les garanties
-        appropriées prévues par le RGPD (clauses contractuelles types, cadres de
-        certification en vigueur).
-      </p>
+        <h2>7. Durée de conservation</h2>
+        <p>
+          Les données stockées localement (préférences, pièces, noms) sont conservées sur
+          votre appareil jusqu'à leur effacement ou la désinstallation de l'application.
+          Les données traitées par Google, RevenueCat et Sentry le sont conformément à leurs
+          propres politiques.
+        </p>
 
-      <h2>7. Durée de conservation</h2>
-      <p>
-        Les données stockées localement (préférences, pièces, noms) sont conservées sur
-        votre appareil jusqu'à leur effacement ou la désinstallation de l'application.
-        Les données traitées par Google, RevenueCat et Sentry le sont conformément à leurs
-        propres politiques.
-      </p>
+        <h2>8. Vos droits</h2>
+        <p>
+          Conformément au RGPD, vous disposez des droits d'accès, de rectification,
+          d'effacement, de limitation, d'opposition, de portabilité, et du droit de retirer
+          votre consentement à tout moment. Pour les exercer, écrivez à
+          <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a>. Vous
+          pouvez aussi introduire une réclamation auprès de la
+          <a href="https://www.cnil.fr" rel="noopener" target="_blank">CNIL</a>.
+        </p>
 
-      <h2>8. Vos droits</h2>
-      <p>
-        Conformément au RGPD, vous disposez des droits d'accès, de rectification,
-        d'effacement, de limitation, d'opposition, de portabilité, et du droit de retirer
-        votre consentement à tout moment. Pour les exercer, écrivez à
-        <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a>. Vous
-        pouvez aussi introduire une réclamation auprès de la
-        <a href="https://www.cnil.fr" rel="noopener" target="_blank">CNIL</a>.
-      </p>
+        <h2 id="delete-data">9. Supprimer vos données</h2>
+        <p>
+          PYRAMIDE n'a pas de compte : les données sont liées à des identifiants aléatoires
+          de l'installation, jamais à votre nom. Pour les supprimer :
+        </p>
+        <ol>
+          <li>
+            <strong>Effacez les données de l'application</strong> dans
+            <code>Paramètres Android → Applications → PYRAMIDE → Stockage → Effacer les
+            données</code>, ou désinstallez-la. Cela supprime tout ce qui est sur le
+            téléphone (noms, options, pièces, habillages) et remplace les identifiants de
+            l'installation : les anciennes données ne sont plus reliées à votre appareil.
+          </li>
+          <li>
+            <strong>Supprimez l'identifiant publicitaire</strong> (voir §10).
+          </li>
+          <li>
+            <strong>Pour le reste</strong>, écrivez à
+            <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a> avec l'objet
+            « Suppression de données ». Nous supprimons les données de mesure d'audience
+            (Firebase), les rapports de plantage (Sentry) et l'identifiant d'achat
+            (RevenueCat) que nous pouvons relier à votre demande, sous un mois.
+          </li>
+        </ol>
+        <p>
+          Sont conservés : l'historique de vos achats chez Google Play, géré par Google
+          avec votre compte Google, et les données publicitaires traitées par Google AdMob
+          selon ses propres règles. Les autres données restent chez nos prestataires
+          jusqu'à leur suppression automatique, au plus tard à la fin de la durée de
+          conservation réglée chez chacun.
+        </p>
 
-      <h2 id="suppression">9. Supprimer vos données</h2>
-      <p>
-        PYRAMIDE n'a pas de compte : les données sont liées à des identifiants aléatoires
-        de l'installation, jamais à votre nom. Pour les supprimer :
-      </p>
-      <ol>
-        <li>
-          <strong>Effacez les données de l'application</strong> dans
-          <code>Paramètres Android → Applications → PYRAMIDE → Stockage → Effacer les
-          données</code>, ou désinstallez-la. Cela supprime tout ce qui est sur le
-          téléphone (noms, options, pièces, habillages) et remplace les identifiants de
-          l'installation : les anciennes données ne sont plus reliées à votre appareil.
-        </li>
-        <li>
-          <strong>Supprimez l'identifiant publicitaire</strong> (voir §10).
-        </li>
-        <li>
-          <strong>Pour le reste</strong>, écrivez à
-          <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a> avec l'objet
-          « Suppression de données ». Nous supprimons les données de mesure d'audience
-          (Firebase), les rapports de plantage (Sentry) et l'identifiant d'achat
-          (RevenueCat) que nous pouvons relier à votre demande, sous un mois.
-        </li>
-      </ol>
-      <p>
-        Sont conservés : l'historique de vos achats chez Google Play, géré par Google
-        avec votre compte Google, et les données publicitaires traitées par Google AdMob
-        selon ses propres règles. Les autres données restent chez nos prestataires
-        jusqu'à leur suppression automatique, au plus tard à la fin de la durée de
-        conservation réglée chez chacun.
-      </p>
+        <h2>10. Identifiant publicitaire</h2>
+        <p>
+          Vous pouvez <strong>réinitialiser ou désactiver</strong> l'identifiant
+          publicitaire dans
+          <code>Paramètres Android → Google → Annonces</code> (« Supprimer l'ID
+          publicitaire » / « Désactiver les annonces personnalisées »).
+        </p>
 
-      <h2>10. Identifiant publicitaire</h2>
-      <p>
-        Vous pouvez <strong>réinitialiser ou désactiver</strong> l'identifiant
-        publicitaire dans
-        <code>Paramètres Android → Google → Annonces</code> (« Supprimer l'ID
-        publicitaire » / « Désactiver les annonces personnalisées »).
-      </p>
+        <h2>11. Mineurs</h2>
+        <p>
+          PYRAMIDE est un jeu à boire <strong>destiné aux personnes de 18 ans et plus</strong>
+          et n'est pas conçu pour les enfants. Nous ne collectons pas sciemment de données de
+          personnes de moins de 18 ans.
+        </p>
 
-      <h2>11. Mineurs</h2>
-      <p>
-        PYRAMIDE est un jeu à boire <strong>destiné aux personnes de 18 ans et plus</strong>
-        et n'est pas conçu pour les enfants. Nous ne collectons pas sciemment de données de
-        personnes de moins de 18 ans.
-      </p>
+        <h2>12. Modifications</h2>
+        <p>
+          Cette politique peut être mise à jour. Toute modification sera publiée sur cette
+          page, avec une nouvelle date de mise à jour.
+        </p>
+      </div>
 
-      <h2>12. Modifications</h2>
-      <p>
-        Cette politique peut être mise à jour. Toute modification sera publiée sur cette
-        page, avec une nouvelle date de mise à jour.
-      </p>
+      <div class="lang-block" lang="en" hidden>
+        <header>
+          <p class="eyebrow">PYRAMIDE</p>
+          <h1>Privacy policy</h1>
+          <p class="meta">
+            Publisher: <strong>GitCommix</strong> · Last updated: December 18, 2026
+          </p>
+        </header>
+
+        <p>
+          PYRAMIDE is a drinking card game app, <strong>for adults aged 18 and
+          over</strong>. This policy explains what data the app processes, why, and what
+          your rights are. We keep data to a minimum: PYRAMIDE requires
+          <strong>no account</strong> and collects no directly identifying data.
+        </p>
+
+        <h2>1. Data controller</h2>
+        <p>
+          The data controller is <strong>GitCommix</strong>, publisher of the PYRAMIDE
+          app.<br />
+          Contact: <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a>
+        </p>
+
+        <h2>2. Data processed</h2>
+        <ul>
+          <li>
+            <strong>No directly identifying data.</strong> The player names you enter
+            are <strong>stored locally</strong> on your device and never sent anywhere.
+          </li>
+          <li>
+            <strong>Advertising (Google AdMob)</strong>: the device's advertising ID and
+            technical data (device type, operating system, approximate country) to serve
+            and measure ads.
+          </li>
+          <li>
+            <strong>Usage analytics (Google Firebase Analytics)</strong>: app installation
+            ID, advertising ID, device type, approximate country or region, screens viewed,
+            purchases and shop actions (looks tried, equipped or unlocked, rewarded ads
+            watched), to understand how the game is used. Player names are never included.
+          </li>
+          <li>
+            <strong>Purchases (Google Play &amp; RevenueCat)</strong>: the status of your
+            subscription / purchases and transaction IDs, to unlock content.
+            <strong>PYRAMIDE never processes any bank details</strong> — payment is
+            handled by Google Play.
+          </li>
+          <li>
+            <strong>Preferences &amp; virtual coins</strong> (language, options, coin
+            balance): stored <strong>locally</strong> on the device.
+          </li>
+          <li>
+            <strong>Technical diagnostics (Sentry)</strong>: when the app crashes or hits
+            an error, technical data (device type, Android version, app version, technical
+            trace of the error) is sent so we can find and fix the problem. These reports
+            <strong>do not include player names</strong> or any direct identifier.
+          </li>
+        </ul>
+
+        <h2>3. Purposes and legal bases</h2>
+        <ul>
+          <li>
+            <strong>Running the game</strong> and remembering your preferences —
+            performance of the service.
+          </li>
+          <li>
+            <strong>Showing ads</strong>: personalized only with
+            <strong>your consent</strong> (see §4), otherwise non-personalized.
+          </li>
+          <li>
+            <strong>Measuring app usage</strong>: in the European Economic Area, the United
+            Kingdom and Switzerland, only with <strong>your consent</strong> (see §4).
+            Elsewhere, this measurement is on by default.
+          </li>
+          <li>
+            <strong>Managing purchases and subscriptions</strong> — performance of the
+            contract.
+          </li>
+          <li>
+            <strong>Detecting and fixing crashes and errors</strong> (diagnostics via
+            Sentry) — <strong>legitimate interest</strong> in keeping the app stable and
+            secure.
+          </li>
+        </ul>
+
+        <h2>4. Advertising, analytics and consent</h2>
+        <p>
+          In the European Economic Area, the United Kingdom and Switzerland, a
+          <strong>Google consent form (UMP)</strong> is shown the first time you open the
+          app. You can <strong>accept</strong> or <strong>refuse</strong> personalized
+          ads. This choice also applies to usage analytics: without your consent, it stays
+          off. You can <strong>change your choice at any time</strong> with the
+          “Privacy” button in the app's shop, or in your device settings.
+        </p>
+
+        <h2>5. Recipients and processors</h2>
+        <p>The data above may be processed by:</p>
+        <ul>
+          <li>
+            <strong>Google</strong> (AdMob, Firebase Analytics, Google Play) —
+            <a href="https://policies.google.com/privacy" rel="noopener" target="_blank"
+              >Google privacy policy</a
+            >.
+          </li>
+          <li>
+            <strong>RevenueCat</strong> (subscription management) —
+            <a href="https://www.revenuecat.com/privacy" rel="noopener" target="_blank"
+              >RevenueCat privacy policy</a
+            >.
+          </li>
+          <li>
+            <strong>Sentry</strong> (Functional Software, Inc. — crash and error
+            diagnostics) —
+            <a href="https://sentry.io/privacy/" rel="noopener" target="_blank"
+              >Sentry privacy policy</a
+            >.
+          </li>
+        </ul>
+
+        <h2>6. Transfers outside the European Union</h2>
+        <p>
+          These providers may process data outside the European Union (in particular in
+          the United States). These transfers are covered by the safeguards required by
+          the GDPR (standard contractual clauses, applicable certification frameworks).
+        </p>
+
+        <h2>7. Retention</h2>
+        <p>
+          Data stored locally (preferences, coins, names) stays on your device until you
+          clear it or uninstall the app. Data processed by Google, RevenueCat and Sentry is
+          handled according to their own policies.
+        </p>
+
+        <h2>8. Your rights</h2>
+        <p>
+          Under the GDPR, you have the right to access, rectify, erase, restrict, object,
+          data portability, and to withdraw your consent at any time. To exercise them,
+          write to <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a>. You can
+          also lodge a complaint with the French data protection authority, the
+          <a href="https://www.cnil.fr" rel="noopener" target="_blank">CNIL</a>, or with
+          the authority in your country.
+        </p>
+
+        <h2 data-anchor="delete-data">9. Delete your data</h2>
+        <p>
+          PYRAMIDE has no accounts: data is linked to random installation IDs, never to
+          your name. To delete it:
+        </p>
+        <ol>
+          <li>
+            <strong>Clear the app's data</strong> in
+            <code>Android Settings → Apps → PYRAMIDE → Storage → Clear data</code>, or
+            uninstall it. This deletes everything on the phone (names, options, coins,
+            looks) and replaces the installation IDs: the old data is no longer linked to
+            your device.
+          </li>
+          <li>
+            <strong>Delete your advertising ID</strong> (see §10).
+          </li>
+          <li>
+            <strong>For anything else</strong>, write to
+            <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a> with the
+            subject “Data deletion”. We delete the analytics data (Firebase), crash
+            reports (Sentry) and purchase ID (RevenueCat) that we can link to your
+            request, within one month.
+          </li>
+        </ol>
+        <p>
+          What is kept: your purchase history at Google Play, managed by Google with your
+          Google account, and advertising data processed by Google AdMob under its own
+          rules. Other data stays with our providers until it is deleted automatically, at
+          the latest at the end of the retention period set with each of them.
+        </p>
+
+        <h2>10. Advertising ID</h2>
+        <p>
+          You can <strong>reset or turn off</strong> the advertising ID in
+          <code>Android Settings → Google → Ads</code> (“Delete advertising ID” / “Opt
+          out of Ads Personalization”).
+        </p>
+
+        <h2>11. Minors</h2>
+        <p>
+          PYRAMIDE is a drinking game <strong>intended for people aged 18 and
+          over</strong> and is not designed for children. We do not knowingly collect data
+          from anyone under 18.
+        </p>
+
+        <h2>12. Changes</h2>
+        <p>
+          This policy may be updated. Any change will be posted on this page, with a new
+          “last updated” date.
+        </p>
+      </div>
 
       <footer>
         © 2026 GitCommix — PYRAMIDE. Contact :
         <a href="mailto:support@gitcommix.fr">support@gitcommix.fr</a>
       </footer>
     </div>
+    <script>
+      // Langue : ?lang=, sinon dernier choix, sinon celle du navigateur.
+      (function () {
+        var titles = { fr: 'Politique de confidentialité — PYRAMIDE', en: 'Privacy policy — PYRAMIDE' };
+        function show(lang) {
+          document.querySelectorAll('.lang-block').forEach(function (b) {
+            b.hidden = b.lang !== lang;
+          });
+          document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b.dataset.setLang === lang));
+          });
+          document.documentElement.lang = lang;
+          document.title = titles[lang];
+          var id = location.hash.slice(1);
+          var target = id && document.querySelector(
+            '.lang-block[lang="' + lang + '"] [id="' + id + '"], .lang-block[lang="' + lang + '"] [data-anchor="' + id + '"]'
+          );
+          if (target) target.scrollIntoView();
+        }
+        var asked = new URLSearchParams(location.search).get('lang');
+        var saved = null;
+        try { saved = localStorage.getItem('lang'); } catch (e) {}
+        var lang = asked || saved || ((navigator.language || 'fr').slice(0, 2) === 'fr' ? 'fr' : 'en');
+        show(lang === 'en' ? 'en' : 'fr');
+        document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            try { localStorage.setItem('lang', b.dataset.setLang); } catch (e) {}
+            show(b.dataset.setLang);
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
